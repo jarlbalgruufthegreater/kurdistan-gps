@@ -1,0 +1,90 @@
+```
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+target/
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+.venv.bak/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git/
+.mypy_cache/
+.pytest_cache/
+.hypothesis/
+
+# Node.js
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+node_modules/
+dist/
+build/
+coverage/
+.nyc_output
+.grunt
+bower_components/
+.jspm_packages/
+node/
+.sass-cache
+connect.lock
+.urljump
+jspm_packages/
+typings/
+.npm
+.npmrc
+.eslintcache
+.autoconf
+.autotools
+.autorevision
+.autoupdate
+.autoversion
+.autogen
+.autotools
+.autorevision
+.autoupdate
+.autoversion
+
+# Vite specific
+!.vite/
+.vite/
+
+# Temporary files
+*.tmp
+*.temp
+*~
+.DS_Store
+Thumbs.db
+```
